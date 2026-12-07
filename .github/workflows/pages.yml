@@ -24,6 +24,7 @@ jobs:
           unzip -q drone-mission-lab-v0.3.2.zip -d extracted
           mkdir site
           cp -R extracted/drone-mission-lab/{index.html,css,js,vendor} site/
+          sed -i -E 's@((css|js)/[^" ]+)"@\1?v=0.3.2"@g' site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
