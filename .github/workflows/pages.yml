@@ -21,7 +21,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare classroom files
         run: |
-          unzip -q drone-mission-lab-v0.3.0.zip -d extracted
+          unzip -q drone-mission-lab-v0.3.2.zip -d extracted
           mkdir site
           cp -R extracted/drone-mission-lab/{index.html,css,js,vendor} site/
       - uses: actions/upload-pages-artifact@v3
